@@ -49,20 +49,6 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 
 ---
 
-## Design Specifications
-
-| Parameter | Value |
-|---|---|
-| Operating frequency (f) | ______ GHz |
-| Wavelength, λ = c/f | ______ mm |
-| Dipole length, L = λ/2 | ______ mm |
-| Arm length, L/2 | ______ mm |
-| Conductor radius | ______ mm |
-| Feed gap | ______ mm |
-| Substrate / boundary | Radiation box (λ/4 air-buffer on all sides) |
-
----
-
 ## Procedure
 
 1. **Launch Ansys HFSS** and create a new project. Insert an **HFSS Design** with solution type **Driven Modal**.
@@ -90,9 +76,8 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 ---
 
 ## Observations
-
-*(Include your own table / plots relevant to the experiment.)*
-
+<img width="486" height="729" alt="WhatsApp Image 2026-12-20 at 2 06 00 PM" src="https://github.com/user-attachments/assets/728920c0-fc6e-4ffb-9db7-de073fbe31a9" />   
+<img width="493" height="657" alt="WhatsApp Image 2026-12-20 at 2 06 00 PM (1)" src="https://github.com/user-attachments/assets/73ac06e9-d548-4345-8e18-e53d9cf5b6f7" />
 
 ### Graphs
 
@@ -113,16 +98,6 @@ The antenna is usually fed at the centre gap using a **lumped port** or a **wave
 3. Verify that the port impedance matches the intended feed impedance before analysing S11/VSWR.
 4. Check for geometry validation errors before running the simulation.
 
-## Result
- 
-Resonant Frequency = GHz  
-
-Return loss = dB
-
-VSWR = 
-
-Gain = 
-
 ## Conclusion
-
-A half-wave dipole antenna was designed and simulated at ______ GHz using Ansys HFSS.
+A half-wave dipole antenna was designed and simulated at 1 GHz using Ansys HFSS.
+<img width="506" height="379" alt="WhatsApp Image 2026-12-20 at 2 06 00 PM (2)" src="https://github.com/user-attachments/assets/726fa807-637f-4a3b-9fc5-fbc658ca1e4d" />
